@@ -7,7 +7,7 @@
     "test": "tests"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "jest"
   },
   "repository": {
     "type": "git",
@@ -18,5 +18,8 @@
   "bugs": {
     "url": "https://github.com/Mikkou/football-scoreboard/issues"
   },
-  "homepage": "https://github.com/Mikkou/football-scoreboard#readme"
+  "homepage": "https://github.com/Mikkou/football-scoreboard#readme",
+  "dependencies": {
+    "jest": "^30.2.0"
+  }
 }
